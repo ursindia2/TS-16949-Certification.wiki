@@ -1,6 +1,6 @@
 # The purpose of TS 16949 certification Automotive QMS system
 
-The principles of [TS 16949 Certification](http://www.ursindia.com/ts_16949.aspx)quality management are:
+The principles of [TS 16949 Certification](http://www.ursindia.com/ts_16949.aspx) quality management are:
 Quality is achieved through conformance to defined specifications in terms of performance, price, and delivery and is not just limited to how a product or service looks or performs.
 Customer satisfaction is gain by understanding the customer needs and using methods to ensure that these requirements are consistently met.
 Controlling & improving processes are achieved through the use of documented policies, procedures, and continual improvement activities.
